@@ -1,6 +1,6 @@
 # rohit-web: Claude Context
 
-> **Runs:** Class 4, cloud only. Work starts in a Claude cloud thread on this repo (project "Personal site"). Read this file first; work on a branch and open a PR.
+> **Runs:** Class 4, cloud only. Work starts in a Claude cloud thread on this repo (Personal Claude project since 2026-12-17, Site track; Niwav-DevOps 01, 07). Read this file first; work on a branch and open a PR.
 > **Golden dir:** none (no host). The repo on GitHub is the master copy of the site, never of the private sources.
 > **Host-bound steps:** none here. Exports that need private data run in the owning project (Travel on the Mac mini) and arrive as PRs.
 > **Outputs:** the public site https://rohit.niwav.in, built by GitHub Actions on merge to `main`. Rohit merges.
